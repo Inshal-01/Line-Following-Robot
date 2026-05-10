@@ -9,7 +9,7 @@ This repository contains the Arduino code for an autonomous line-following robot
 * Dynamic Hill Assist: Integrates an MPU6050 gyroscope/accelerometer to calculate the robot's pitch. If an incline greater than 6 degrees is detected, it automatically applies a speed boost to prevent stalling.
 * PID Reset: Automatically wipes accumulated error memory after an obstacle dodge so the robot does not overcompensate when trying to re-acquire the line.
 
-## Hardware Used:
+## Hardware Used:  
 
 * 1x Arduino UNO R3 (Microcontroller)
 * 1x Motor Driver Shield (v1)
